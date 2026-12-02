@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-02 05:25:45",
+  "updated_at": "2026-12-03 05:21:07",
   "timezone": "Asia/Taipei",
   "time_window_hours": 48,
   "model": "gemini-3.1-flash-lite",
   "concept_count": 25,
-  "global_unique_article_count": 39,
+  "global_unique_article_count": 46,
   "concepts": [
     {
       "concept_id": "C50919",
@@ -12,165 +12,275 @@
       "category": "AI / 半導體",
       "note": "AI 客製化晶片，受惠雲端大廠自研加速器趨勢",
       "source_url": "https://www.cmoney.tw/forum/concept/C50919",
-      "raw_count": 45,
-      "recent_count": 44,
-      "kept_count": 9,
+      "raw_count": 52,
+      "recent_count": 47,
+      "kept_count": 14,
       "news": [
         {
-          "id": "190353043",
-          "title": "市場焦點 台股內資盤 大戶回來了 顯示市場信心回溫中 2026/12/02 04...",
-          "summary": "台股12月首個交易日受內資大戶與投信作帳行情推動，大盤收漲420點至41,540點，成交量連兩日站上兆元。法人預期台股將挑戰前波高點，明年企業獲利仍有成長空間。",
-          "stock_name": "聯亞",
-          "stock_code": "3081",
-          "time": "2026-12-02 04:44",
-          "stocks": [
-            "TWA00",
-            "2303",
-            "3037",
-            "6187",
-            "2454"
-          ],
-          "comment_count": 1,
-          "like_count": 4,
-          "collected_count": 0,
-          "url": "https://www.cmoney.tw/forum/article/190353043"
-        },
-        {
-          "id": "190352667",
-          "title": "半導體鏈在台擴產：載板與材料廠啟動新佈局",
-          "summary": "半導體供應鏈擴大在台佈局，輝達確保載板產能，欣興預計2027年第2季開出擴充產能，景碩則規劃將高階ABF載板產能擴至現有規模3.5倍。此外，日商富士軟片於新竹設立新廠，預計明年4月營運。",
-          "stock_name": "欣興",
-          "stock_code": "3037",
-          "time": "2026-12-02 03:32",
-          "stocks": [
-            "TWA00",
-            "3037",
-            "3189",
-            "2330"
-          ],
-          "comment_count": 0,
-          "like_count": 1,
-          "collected_count": 0,
-          "url": "https://www.cmoney.tw/forum/article/190352667"
-        },
-        {
-          "id": "190351727",
-          "title": "剛查了一下巨有借券放空開始增加是從11月4號，聯發科借券放空明顯增加是從10月1...",
-          "summary": "巨有科技與聯發科近期借券放空餘額顯著增加，分別自11月4日與10月15日開始累積。目前兩者借券餘額已達臨界點，若股價持續上漲，空單可能面臨虧損並被迫認賠回補，進而推升股價，建議投資人持續觀察後續變化。",
-          "stock_name": "聯發科",
-          "stock_code": "2454",
-          "time": "2026-12-02 00:56",
-          "stocks": [
-            "8227",
-            "2454"
-          ],
-          "comment_count": 0,
-          "like_count": 5,
-          "collected_count": 0,
-          "url": "https://www.cmoney.tw/forum/article/190351727"
-        },
-        {
-          "id": "190351232",
-          "title": "美股十二月開局多空拉鋸，輝達領軍台指期走高",
-          "summary": "美股科技股強勢，費城半導體指數早盤漲幅逾3%，帶動台指期夜盤反彈。輝達因傳出美國政府可能入股及發布AI新計畫，股價一度大漲近5%。",
+          "id": "190384406",
+          "title": "黃仁勳赴聽證會免驚！多頭總司令張錫喊台股落入委屈價 2027 年拚 6 萬 20...",
+          "summary": "兆豐證券論壇中，張錫指出AI技術週期帶動算力中心電力需求暴增，預估2027年台股企業獲利達10兆元，本益比回落至13倍。留政鈺建議聚焦AI資料中心、GPU與ASIC、能源與散熱、次世代記憶體、PCB材料、CPO及特用化學。",
           "stock_name": "台積電",
           "stock_code": "2330",
-          "time": "2026-12-02 00:04",
+          "time": "2026-12-03 04:22",
           "stocks": [
             "TWA00",
             "2330",
+            "2303",
+            "2317",
+            "3037"
+          ],
+          "comment_count": 0,
+          "like_count": 3,
+          "collected_count": 0,
+          "url": "https://www.cmoney.tw/forum/article/190384406"
+        },
+        {
+          "id": "190382776",
+          "title": "核電公投過關 不算全民共識！公投，對我來講都是多餘的",
+          "summary": "行政院長卓榮泰表示，針對廢除非核家園公投，政府將依法提出因應作為，未來是否全面發展核電需社會共識。目前能源配比設定為再生能源佔20%，若發展順利可取代燃煤，若有需求將評估新式核能技術。",
+          "stock_name": "台積電",
+          "stock_code": "2330",
+          "time": "2026-12-02 23:51",
+          "stocks": [
+            "TWA00",
+            "2330",
+            "3711",
+            "2408",
             "2303"
+          ],
+          "comment_count": 3,
+          "like_count": 8,
+          "collected_count": 1,
+          "url": "https://www.cmoney.tw/forum/article/190382776"
+        },
+        {
+          "id": "190381642",
+          "title": "法人一日買超金額排行榜",
+          "summary": "台股今日震盪劇烈，早盤大漲後由紅翻黑，終場下跌288點。法人籌碼方面，投信買超49億元，外資小幅賣超，自營商賣超56億元。個股表現上，台積電獲法人買超125億元，穩懋獲買超59億元，華通獲買超42億元。",
+          "stock_name": "台積電、穩懋、華通",
+          "stock_code": "2330, 3105, 2313",
+          "time": "2026-12-02 22:18",
+          "stocks": [
+            "2330",
+            "3105",
+            "2313",
+            "3037",
+            "3443"
           ],
           "comment_count": 0,
           "like_count": 9,
-          "collected_count": 1,
-          "url": "https://www.cmoney.tw/forum/article/190351232"
+          "collected_count": 0,
+          "url": "https://www.cmoney.tw/forum/article/190381642"
         },
         {
-          "id": "190349744",
-          "title": "借券高手終於認輸回補 一直以來我都會用0.01%出借股票 希望提高出借機率 也順...",
-          "summary": "聯發科（2454）股價站回4235元頸線，技術面W底成型。外資先前放空權值股導致借券增加，但因聯發科未隨大盤破底，借券者認輸回補。後續行情觀察重點為12月10日公布的營收數據，若能突破頸線壓力，有望迎來新一波回升行情。",
-          "stock_name": "聯發科",
-          "stock_code": "2454",
-          "time": "2026-12-01 22:16",
+          "id": "190381446",
+          "title": "震盪洗盤找節奏：兩檔回測關鍵均線的觀察筆記",
+          "summary": "京元電子（2449）今日收盤價194.5元回測月線支撐，下方5日線與今日低點形成支撐帶，若能守穩且量縮止穩，短線結構尚可。頎邦（6147）收盤145元回踩月線與年線交會區，觀察重點在於後續能否守穩5日線。",
+          "stock_name": "京元電子、頎邦",
+          "stock_code": "2449, 6147",
+          "time": "2026-12-02 22:01",
           "stocks": [
-            "2454"
+            "2449",
+            "6147",
+            "TWA00",
+            "2330"
           ],
-          "comment_count": 28,
-          "like_count": 212,
-          "collected_count": 5,
-          "url": "https://www.cmoney.tw/forum/article/190349744"
+          "comment_count": 0,
+          "like_count": 26,
+          "collected_count": 0,
+          "url": "https://www.cmoney.tw/forum/article/190381446"
         },
         {
-          "id": "190349730",
-          "title": "法人一日買超金額排行榜",
-          "summary": "12月1日台股三大法人合計買超257.31億元，資金集中於大型權值IC設計、記憶體及PCB載板族群。聯發科（2454）獲買超82.54億元居冠，世芯-KY（3661）與南亞科（2408）亦獲法人大舉加碼。",
-          "stock_name": "聯發科、世芯-KY、南亞科",
-          "stock_code": "2454, 3661, 2408",
-          "time": "2026-12-01 22:15",
+          "id": "190381183",
+          "title": "兩岸猿聲啼不住，籌碼已過低谷區？",
+          "summary": "輝達財務長表示AI算力需求仍供不應求，雲端合約金額超過2.5兆美元，且無數據顯示AI資本支出將於2027或2028年見頂。儘管新興算力業者因融資成本上升而評估擴建規模，但對輝達整體業務影響有限。",
+          "stock_name": "鴻海、台積電",
+          "stock_code": "2317, 2330",
+          "time": "2026-12-02 21:43",
+          "stocks": [
+            "2317",
+            "2330",
+            "3231",
+            "0050"
+          ],
+          "comment_count": 31,
+          "like_count": 231,
+          "collected_count": 1,
+          "url": "https://www.cmoney.tw/forum/article/190381183"
+        },
+        {
+          "id": "190380725",
+          "title": "算力轉向雙引擎、台幣守穩33元：大洗盤時才見真功夫",
+          "summary": "算力市場走向晶片與客製化晶片並行的雙引擎格局。聯發科首款加速器開始出貨，但股價重挫跌破四千元；創意則逆勢大漲，顯示資金在算力族群中挑選基本面與籌碼結構。",
+          "stock_name": "聯發科、創意",
+          "stock_code": "2454, 3443",
+          "time": "2026-12-02 21:06",
           "stocks": [
             "2454",
             "3661",
-            "2408",
-            "3105",
-            "8299"
-          ],
-          "comment_count": 1,
-          "like_count": 18,
-          "collected_count": 0,
-          "url": "https://www.cmoney.tw/forum/article/190349730"
-        },
-        {
-          "id": "190348199",
-          "title": "12/1阿姨聊ABF三雄：漲停鎖不住的盤面藏什麼玄機？",
-          "summary": "ABF載板三雄欣興（3037）、南電（8046）、景碩（3189）盤中一度衝高。欣興靠規模與大客戶長約綁定，表現相對強勢；景碩毛利率佳但產品線集中；南電則採短約報價策略。",
-          "stock_name": "欣興、南電、景碩",
-          "stock_code": "3037, 8046, 3189",
-          "time": "2026-12-01 20:12",
-          "stocks": [
-            "TWA00",
-            "8046",
-            "3189",
-            "3037",
-            "2330"
-          ],
-          "comment_count": 6,
-          "like_count": 61,
-          "collected_count": 12,
-          "url": "https://www.cmoney.tw/forum/article/190348199"
-        },
-        {
-          "id": "190341665",
-          "title": "3661世芯KY｜未出現開高走低的失控殺盤反而將全天籌碼收斂",
-          "summary": "世芯-KY(3661)今日收盤大漲280元，成交量較午盤預估明顯收斂，顯示獲利了結籌碼已消化，進入惜售控盤狀態。技術面上，股價跳空站穩前波壓力區，正式宣告結束兩週箱型洗盤，結構進入主升段。",
-          "stock_name": "世芯-KY",
-          "stock_code": "3661",
-          "time": "2026-12-01 13:54",
-          "stocks": [
-            "3661"
+            "3035",
+            "2330",
+            "TWA00"
           ],
           "comment_count": 0,
-          "like_count": 22,
-          "collected_count": 3,
-          "url": "https://www.cmoney.tw/forum/article/190341665"
+          "like_count": 35,
+          "collected_count": 8,
+          "url": "https://www.cmoney.tw/forum/article/190380725"
         },
         {
-          "id": "190326068",
-          "title": "12月1日投資早報 美股週一收高，那斯達克漲1.45%，收24,479.21點；...",
-          "summary": "台積電(2330)受惠外資終結連10賣並回頭買超，股價上漲100元。市場分析指出，輝達Rubin晶片因HBM4良率、先進封裝及散熱零件問題導致出貨遞延，但產品組合將回流Blackwell，需求並未反轉。",
-          "stock_name": "台積電",
-          "stock_code": "2330",
-          "time": "2026-12-01 07:02",
+          "id": "190380316",
+          "title": "訊號來了 皇翔公告大買國巨與聯發科",
+          "summary": "皇翔建設公告取得聯發科（2454）152張，累積持有537張，平均成本4183元；另取得國巨（2327）677張，累積持有1389張，平均成本761元。",
+          "stock_name": "聯發科、國巨",
+          "stock_code": "2454, 2327",
+          "time": "2026-12-02 20:35",
           "stocks": [
+            "2545",
+            "2454",
+            "2330",
+            "2308",
+            "2327"
+          ],
+          "comment_count": 3,
+          "like_count": 21,
+          "collected_count": 0,
+          "url": "https://www.cmoney.tw/forum/article/190380316"
+        },
+        {
+          "id": "190379868",
+          "title": "1202股市全威盤後選股",
+          "summary": "外資與投信同步買超標的包括穩懋（3105）、創意（3443）、可成（2474）、華通（2313）及元大金（2885）。外資吸籌卡位標的包含潤隆（1808）、上海商銀（5876）、萊德光電-KY（7717）、聚陽（1477。",
+          "stock_name": "穩懋、創意、可成",
+          "stock_code": "3105, 3443, 2474",
+          "time": "2026-12-02 20:05",
+          "stocks": [
+            "TWA00",
+            "2474",
+            "3105",
+            "3443",
+            "1808"
+          ],
+          "comment_count": 14,
+          "like_count": 87,
+          "collected_count": 1,
+          "url": "https://www.cmoney.tw/forum/article/190379868"
+        },
+        {
+          "id": "190378620",
+          "title": "12/2 加權指數 及 三大法人買賣分析 資金流向",
+          "summary": "台股12月2日開高走低，終場下跌288點收41,252點。法人籌碼方面，投信買超49.01億元為撐盤主力，外資與自營商則小幅賣超。資金流向顯示，低軌衛星與PCB相關個股如華通、敬鵬、穩懋表現較佳，台積電亦有支撐；",
+          "stock_name": "華通",
+          "stock_code": "2313",
+          "time": "2026-12-02 18:37",
+          "stocks": [
+            "TWA00",
+            "2313",
+            "2355",
+            "3105",
             "2330"
           ],
-          "comment_count": 54,
-          "like_count": 1270,
-          "collected_count": 16,
-          "url": "https://www.cmoney.tw/forum/article/190326068"
+          "comment_count": 16,
+          "like_count": 120,
+          "collected_count": 2,
+          "url": "https://www.cmoney.tw/forum/article/190378620"
+        },
+        {
+          "id": "190377549",
+          "title": "12/2阿姨盤後拆解！",
+          "summary": "12月2日台股震盪劇烈，終場下跌288點。外資雖中斷連買轉為小賣，但回頭加碼台積電逾140億元護盤，並同步加碼華通、元晶與敬鵬。金融股出現分歧，國泰金、中信金獲外資買進，第一金、永豐金、兆豐金則由投信連續買超。",
+          "stock_name": "台積電",
+          "stock_code": "2330",
+          "time": "2026-12-02 17:26",
+          "stocks": [
+            "TWA00",
+            "2330",
+            "6443",
+            "2317",
+            "2313"
+          ],
+          "comment_count": 8,
+          "like_count": 79,
+          "collected_count": 19,
+          "url": "https://www.cmoney.tw/forum/article/190377549"
+        },
+        {
+          "id": "190376541",
+          "title": "勵威官網最新更新！除了最新探針卡外+最新的光學Aoi機台！驚",
+          "summary": "勵威官網更新顯示，除既有的探針卡產品外，新增光學AOI檢測機台、無塵室微粒子檢查設備，並跨足被動元件測試領域。市場關注此舉是否預示公司將有重大訊息公告或後續營運規劃，相關動態引起市場對其未來發展的期待。",
+          "stock_name": "勵威",
+          "stock_code": "5246",
+          "time": "2026-12-02 16:47",
+          "stocks": [
+            "TWA00",
+            "5246",
+            "7856",
+            "2330",
+            "6515"
+          ],
+          "comment_count": 11,
+          "like_count": 105,
+          "collected_count": 0,
+          "url": "https://www.cmoney.tw/forum/article/190376541"
+        },
+        {
+          "id": "190376161",
+          "title": "開盤一路殺翻黑！早盤提醒又應驗，外資沒跑今天到底是誰在倒貨？",
+          "summary": "12月2日台股高低震盪1,771點，終場下跌288點。盤中受美伊和談變數及輝達執行長赴美聽證會雜音影響，高價股與AI權值股遭獲利賣壓。三大法人中，外資僅小賣2.67億元，投信買超49億元，自營商賣超56.95億元。",
+          "stock_name": "台積電",
+          "stock_code": "2330",
+          "time": "2026-12-02 16:28",
+          "stocks": [
+            "TWA00",
+            "2330",
+            "2454",
+            "2317",
+            "2367"
+          ],
+          "comment_count": 5,
+          "like_count": 96,
+          "collected_count": 19,
+          "url": "https://www.cmoney.tw/forum/article/190376161"
+        },
+        {
+          "id": "190364396",
+          "title": "🐎盤中焦點股🐎 1.台玻(1802)：玻纖布供應持續吃緊，股價續強靠攏72元，收...",
+          "summary": "盤面焦點股包括：台玻因玻纖布供應吃緊股價續強；盟立受惠先進封裝與機器人題材漲停；台積電受ADR上漲激勵，早盤叩關季線；創意自結10月淨利年增156.4%帶動ASIC族群走揚；矽格與信驊深化策略合作打造SLT產線；",
+          "stock_name": "台積電",
+          "stock_code": "2330",
+          "time": "2026-12-02 10:51",
+          "stocks": [
+            "2330",
+            "2464",
+            "6282",
+            "8099",
+            "8996"
+          ],
+          "comment_count": 37,
+          "like_count": 85,
+          "collected_count": 2,
+          "url": "https://www.cmoney.tw/forum/article/190364396"
+        },
+        {
+          "id": "190348834",
+          "title": "鴻海MACD低檔翻紅，熟悉的均線收復行情又要開始了嗎？",
+          "summary": "鴻海（2317）近期股價自204元低點反彈，已站上5日線與10日線，且10日線向上彎曲。技術面上，MACD於零軸下方出現黃金交叉，柱狀體由綠翻紅，顯示空方動能衰退。籌碼面則呈現外資連續4個交易日買超。",
+          "stock_name": "鴻海",
+          "stock_code": "2317",
+          "time": "2026-12-01 21:01",
+          "stocks": [
+            "2317",
+            "2330",
+            "3231",
+            "0050"
+          ],
+          "comment_count": 40,
+          "like_count": 322,
+          "collected_count": 1,
+          "url": "https://www.cmoney.tw/forum/article/190348834"
         }
       ],
-      "kept_count_before_global_dedupe": 9,
+      "kept_count_before_global_dedupe": 14,
       "dedup_removed_count": 0
     },
     {
@@ -192,82 +302,138 @@
       "category": "先進封裝",
       "note": "AI GPU 與 HBM 關鍵封裝技術",
       "source_url": "https://www.cmoney.tw/forum/concept/C50909",
-      "raw_count": 43,
-      "recent_count": 42,
-      "kept_count": 4,
+      "raw_count": 55,
+      "recent_count": 51,
+      "kept_count": 7,
       "news": [
         {
-          "id": "190351266",
-          "title": "PMI數據不錯 但是油和US10Y有點太綠了",
-          "summary": "台積電（2330）：美國製造業PMI數據顯示整體指數與新訂單優於預期，市場解讀為鷹派訊號，導致美債利率與美元走高。儘管PMI數據公布後AI相關股價一度回落，但因價格指數回落至70.2且市場賣壓較輕，分析認為短期內AI股價。",
-          "stock_name": "台積電",
-          "stock_code": "2330",
-          "time": "2026-12-02 00:08",
+          "id": "190384182",
+          "title": "《精材》盤中發出起漲訊號、盤後又入選「主動式ETF加碼」",
+          "summary": "精材（3374）12月2日盤中曾發出起漲訊號，但收盤下跌5.48%至362元，成交量16,789張，大戶買賣超為-3,052張。技術面上站上5日均線但跌破20日均線，三大法人合計賣超1,792張。",
+          "stock_name": "精材",
+          "stock_code": "3374",
+          "time": "2026-12-03 03:40",
+          "stocks": [
+            "3374"
+          ],
+          "comment_count": 0,
+          "like_count": 1,
+          "collected_count": 0,
+          "url": "https://www.cmoney.tw/forum/article/190384182"
+        },
+        {
+          "id": "190383780",
+          "title": "上班沒看盤？1 分鐘看懂《欣興》12/02 發生什麼事",
+          "summary": "欣興（3037）12月2日盤中發出轉弱訊號，收盤下跌2.82%至759元，成交量54,315張，大戶買賣超為-2,084張。技術面上站上5日及20日均線，成交量為5日均量1.7倍。",
+          "stock_name": "欣興",
+          "stock_code": "3037",
+          "time": "2026-12-03 02:25",
+          "stocks": [
+            "3037"
+          ],
+          "comment_count": 0,
+          "like_count": 2,
+          "collected_count": 0,
+          "url": "https://www.cmoney.tw/forum/article/190383780"
+        },
+        {
+          "id": "190383776",
+          "title": "黃仁勳結束國會作證後 無預警現身輝達GTC華府場 2026-12-03 00:2...",
+          "summary": "輝達（NVDA）執行長黃仁勳現身GTC華府大會，介紹太空運算系統Kyber Galaxy、貨櫃式AI資料中心及開源模型等新產品。",
+          "stock_name": "輝達",
+          "stock_code": "NVDA",
+          "time": "2026-12-03 02:24",
           "stocks": [
             "TWA00",
-            "2330"
+            "2330",
+            "2383",
+            "2454",
+            "3711"
           ],
           "comment_count": 0,
           "like_count": 9,
           "collected_count": 0,
-          "url": "https://www.cmoney.tw/forum/article/190351266"
+          "url": "https://www.cmoney.tw/forum/article/190383776"
         },
         {
-          "id": "190350671",
-          "title": "連續第二根漲停板",
-          "summary": "欣興（3037）股價連續兩日漲停，今日以781元鎖死並突破月線。盤面呈現內資大戶與隔日沖主力主導，三大法人合計賣超1,786張。",
-          "stock_name": "欣興",
-          "stock_code": "3037",
-          "time": "2026-12-01 23:13",
-          "stocks": [
-            "3037"
-          ],
-          "comment_count": 1,
-          "like_count": 7,
-          "collected_count": 0,
-          "url": "https://www.cmoney.tw/forum/article/190350671"
-        },
-        {
-          "id": "190350265",
-          "title": "多頭尬空秀即將要上演！！！",
-          "summary": "台股近期融資增加且選擇權OI顯示挑戰壓力，市場關注週結算與後續重大經濟數據。PCB、ABF與CCL族群被視為反攻指標，其中被納入MSCI成分股者受矚目。",
-          "stock_name": "台燿",
-          "stock_code": "6274",
-          "time": "2026-12-01 22:45",
-          "stocks": [
-            "TWA00",
-            "6274",
-            "3583",
-            "6285",
-            "3491"
-          ],
-          "comment_count": 8,
-          "like_count": 89,
-          "collected_count": 4,
-          "url": "https://www.cmoney.tw/forum/article/190350265"
-        },
-        {
-          "id": "190326678",
-          "title": "10月12號以來融資大減2200億",
-          "summary": "台積電（2330）：10月中旬以來上市融資餘額大減2200億，顯示短線投資客離場。外資首次回補現貨，但期貨空單仍高，借券賣出餘額單日大減。",
+          "id": "190383744",
+          "title": "美國非農恐大幅降溫！法國大行預計新增就業僅7.5萬 美聯儲加息路徑有變？ 12-...",
+          "summary": "Natixis首席經濟學家預計美國11月非農就業新增7.5萬人，失業率升至4.2%，勞動力市場呈現「穩健但不火熱」。市場焦點將轉向下週CPI數據，若非農數據顯示就業降溫但未惡化，美聯儲短期謹慎立場預期不變，後續方向取決於。",
           "stock_name": "台積電",
           "stock_code": "2330",
-          "time": "2026-12-01 08:12",
+          "time": "2026-12-03 02:07",
           "stocks": [
             "TWA00",
-            "2413",
-            "0050",
-            "3715",
-            "2330"
+            "3037",
+            "8046",
+            "2330",
+            "6187"
           ],
-          "comment_count": 20,
-          "like_count": 254,
-          "collected_count": 6,
-          "url": "https://www.cmoney.tw/forum/article/190326678"
+          "comment_count": 0,
+          "like_count": 6,
+          "collected_count": 0,
+          "url": "https://www.cmoney.tw/forum/article/190383744"
+        },
+        {
+          "id": "190381764",
+          "title": "昨天還很強今天收黑，殺成這樣還能抱嗎？明天關鍵防守位怎麼看？",
+          "summary": "欣興（3037）今日股價波動劇烈，盤中一度衝高後收跌。分析指出，其均線結構仍維持多頭趨勢，且今日成交量放大有助於洗去短線浮額，盤中觀察外盤買氣仍佔優勢，顯示下方有承接力道。",
+          "stock_name": "欣興",
+          "stock_code": "3037",
+          "time": "2026-12-02 22:30",
+          "stocks": [
+            "TWA00",
+            "3037",
+            "3189",
+            "2344",
+            "2408"
+          ],
+          "comment_count": 2,
+          "like_count": 33,
+          "collected_count": 5,
+          "url": "https://www.cmoney.tw/forum/article/190381764"
+        },
+        {
+          "id": "190379482",
+          "title": "千點劇震開高走低！關鍵支撐守住了嗎？盤後逐一檢視持股",
+          "summary": "欣興（3037）雖留上影線但收盤穩守五日線與月線，外資轉為買超；台玻（1802）回測月線收腳，投信連續買超；潤弘（2597）法人連續買超，均線多頭排列；可成（2474）站回五日線與十日線，法人轉買；",
+          "stock_name": "欣興",
+          "stock_code": "3037",
+          "time": "2026-12-02 19:37",
+          "stocks": [
+            "6770",
+            "1303",
+            "3037",
+            "1802",
+            "6725"
+          ],
+          "comment_count": 3,
+          "like_count": 44,
+          "collected_count": 3,
+          "url": "https://www.cmoney.tw/forum/article/190379482"
+        },
+        {
+          "id": "190377388",
+          "title": "12/2 00981A 南電減到 690 張",
+          "summary": "主動式ETF 00981A近期持續調整持股，其中南電（8046）自11月17日起連續6次減碼，部位大幅下降；緯穎（6669）亦連續兩個揭露日減碼。",
+          "stock_name": "南電",
+          "stock_code": "8046",
+          "time": "2026-12-02 17:19",
+          "stocks": [
+            "00981A",
+            "8046",
+            "6669",
+            "2383",
+            "3037"
+          ],
+          "comment_count": 6,
+          "like_count": 18,
+          "collected_count": 2,
+          "url": "https://www.cmoney.tw/forum/article/190377388"
         }
       ],
-      "kept_count_before_global_dedupe": 7,
-      "dedup_removed_count": 3
+      "kept_count_before_global_dedupe": 18,
+      "dedup_removed_count": 11
     },
     {
       "concept_id": "C50914",
@@ -275,66 +441,85 @@
       "category": "記憶體",
       "note": "AI 伺服器核心記憶體規格",
       "source_url": "https://www.cmoney.tw/forum/concept/C50914",
-      "raw_count": 47,
-      "recent_count": 46,
-      "kept_count": 3,
+      "raw_count": 53,
+      "recent_count": 49,
+      "kept_count": 4,
       "news": [
         {
-          "id": "190352638",
-          "title": "【12/01盤後】09:00 發出起漲訊號的《南亞科》，收盤 +9.01%",
-          "summary": "南亞科（2408）於12月1日盤中觸及漲停，終場收在369.0元，漲幅9.01%。當日成交量53,259張，大戶買賣超為正20,344張，外資與投信分別買超13,391張及822張，自營商則賣超771張。",
+          "id": "190384474",
+          "title": "AI記憶體需求看不到盡頭！美光：未來兩年供應更吃緊 DRAM價格走揚、NAND合...",
+          "summary": "美光管理層表示AI記憶體需求強勁，預期2027至2028年供應將更吃緊。公司已簽署多份多年期戰略協議，鎖定需求並規劃產能。技術上，美光正推進HBM3E升級至HBM4及垂直堆疊技術，並擴大資料中心SSD布局。",
           "stock_name": "南亞科",
           "stock_code": "2408",
-          "time": "2026-12-02 03:17",
+          "time": "2026-12-03 04:41",
+          "stocks": [
+            "TWA00",
+            "2408",
+            "3260",
+            "2344",
+            "2337"
+          ],
+          "comment_count": 0,
+          "like_count": 7,
+          "collected_count": 1,
+          "url": "https://www.cmoney.tw/forum/article/190384474"
+        },
+        {
+          "id": "190382814",
+          "title": "同學會熱門 NO.15《南亞科》12/02 怎麼走？盤後一次看懂",
+          "summary": "南亞科12月2日收盤價357.5元，下跌3.12%，成交量52,572張，收在均價之下，大戶買賣超為-6,276張。技術面上，股價雖站上5日與20日均線，但留下較長上影線且KD指標進入高檔，顯示上方賣壓浮現。",
+          "stock_name": "南亞科",
+          "stock_code": "2408",
+          "time": "2026-12-02 23:55",
           "stocks": [
             "2408"
           ],
           "comment_count": 0,
-          "like_count": 1,
-          "collected_count": 0,
-          "url": "https://www.cmoney.tw/forum/article/190352638"
+          "like_count": 4,
+          "collected_count": 1,
+          "url": "https://www.cmoney.tw/forum/article/190382814"
         },
         {
-          "id": "190348576",
-          "title": "DDR是現在的戰場，3D IC先進封裝可能是未來的新戰場！",
-          "summary": "南亞科屏東廠土地已確認，規劃於2028年下半年投片或引進設備，並於年底前導入矽穿孔（TSV）與晶圓堆疊等3D IC先進封裝技術。該廠定位為先進封裝測試廠，旨在提升產品附加價值，並非記憶體晶圓廠。",
-          "stock_name": "南亞科",
-          "stock_code": "2408",
-          "time": "2026-12-01 20:39",
+          "id": "190380059",
+          "title": "高檔怎麼看穿籌碼正在撤退？看懂這 3組K線訊號，不接最後一棒",
+          "summary": "台積電（2330）等個股在漲幅已大時，若出現高檔爆量長上影線、漲停被反覆敲開的爆量黑K，或高檔空頭吞噬長黑K，均為籌碼鬆動訊號。",
+          "stock_name": "台積電",
+          "stock_code": "2330",
+          "time": "2026-12-02 20:18",
           "stocks": [
-            "2408",
-            "2344",
-            "2337",
-            "8299",
-            "5351"
+            "TWA00",
+            "2313",
+            "2603",
+            "2317",
+            "2330"
           ],
-          "comment_count": 5,
-          "like_count": 31,
-          "collected_count": 1,
-          "url": "https://www.cmoney.tw/forum/article/190348576"
+          "comment_count": 6,
+          "like_count": 42,
+          "collected_count": 12,
+          "url": "https://www.cmoney.tw/forum/article/190380059"
         },
         {
-          "id": "190344658",
-          "title": "春江水暖鴨先知，外資銀彈精準鎖定南亞科、華邦電！",
-          "summary": "南亞科（2408）與華邦電（2337）獲外資重金掃貨，在外資買超股票型類股中分別位居第三及第四名。",
-          "stock_name": "南亞科、華邦電",
-          "stock_code": "2408, 2344",
-          "time": "2026-12-01 16:43",
+          "id": "190379978",
+          "title": "為什麼總是小賺就跑、大虧才砍？問題就集中在這5個習慣。",
+          "summary": "投資人常因扛單不停損、虧損時逆勢操作、滿倉梭哈、頻繁交易及誤將運氣當實力而導致虧損。建議進場前設定跌破關鍵支撐或虧損達本金5%即停損，並採取三三三原則進行倉位管理，即單一個股不超過總資金三成、單日進場不超過五成，並保留三。",
+          "stock_name": "南亞",
+          "stock_code": "1303",
+          "time": "2026-12-02 20:11",
           "stocks": [
+            "TWA00",
+            "2327",
+            "6770",
             "2408",
-            "2344",
-            "2337",
-            "8299",
-            "5351"
+            "1303"
           ],
-          "comment_count": 2,
-          "like_count": 21,
-          "collected_count": 1,
-          "url": "https://www.cmoney.tw/forum/article/190344658"
+          "comment_count": 11,
+          "like_count": 60,
+          "collected_count": 19,
+          "url": "https://www.cmoney.tw/forum/article/190379978"
         }
       ],
-      "kept_count_before_global_dedupe": 9,
-      "dedup_removed_count": 6
+      "kept_count_before_global_dedupe": 18,
+      "dedup_removed_count": 14
     },
     {
       "concept_id": "C50880",
@@ -355,109 +540,141 @@
       "category": "AI 終端",
       "note": "具備 NPU 的新一代個人電腦",
       "source_url": "https://www.cmoney.tw/forum/concept/C50912",
-      "raw_count": 48,
-      "recent_count": 46,
-      "kept_count": 6,
+      "raw_count": 47,
+      "recent_count": 42,
+      "kept_count": 8,
       "news": [
         {
-          "id": "190351280",
-          "title": "我們之前觀察到的新聞說外資最看好的首選是AVGO博通，這些跟ASIC相關的公司已...",
-          "summary": "外資近期將博通（AVGO）列為首選標的，帶動ASIC相關公司股價表現轉強。若國際大廠博通股價同步大漲，預期國內ASIC類股亦將受到連動影響而走強，建議投資人持續觀察相關個股的後續表現。",
-          "stock_name": "聯發科、創意、巨有科技",
-          "stock_code": "2454、3443、8227",
-          "time": "2026-12-02 00:09",
+          "id": "190384294",
+          "title": "《青雲》出現「長黑吞噬」，三大法人同步賣超 499 張",
+          "summary": "青雲（5386）出現長黑吞噬型態，收盤下跌8.71%至141.5元，跌破5日及20日均線。三大法人同步賣超，其中外資賣超497張。",
+          "stock_name": "青雲",
+          "stock_code": "5386",
+          "time": "2026-12-03 03:56",
           "stocks": [
-            "2454",
-            "3443",
-            "8227"
+            "5386"
           ],
           "comment_count": 0,
-          "like_count": 4,
-          "collected_count": 1,
-          "url": "https://www.cmoney.tw/forum/article/190351280"
-        },
-        {
-          "id": "190351246",
-          "title": "１２月搶頭香之華燈初上，斟酌點買賣，１０號重頭戲。",
-          "summary": "緯創（3231）目前股息殖利率約3.29%，雖低於台股高股息ETF存股族偏好的5%至8%水準，但在AI產業成長趨勢下，其營運表現被視為穩健合理。近期法人資金轉向布局，市場關注其在AI供應鏈中的後續發展。",
-          "stock_name": "緯創",
-          "stock_code": "3231",
-          "time": "2026-12-02 00:05",
-          "stocks": [
-            "3231",
-            "2344",
-            "2313",
-            "4979",
-            "2492"
-          ],
-          "comment_count": 0,
-          "like_count": 6,
+          "like_count": 1,
           "collected_count": 0,
-          "url": "https://www.cmoney.tw/forum/article/190351246"
+          "url": "https://www.cmoney.tw/forum/article/190384294"
         },
         {
-          "id": "190349194",
-          "title": "鴻海搶下新一代架構首發商機",
-          "summary": "鴻海（2317）針對歐美資料中心法規趨嚴，與夥伴合作推出模組化「DSX POD」設計。鴻海在工廠端預先整合伺服器、供電及液冷系統並完成測試，縮短現場施工時間。",
+          "id": "190381602",
+          "title": "外資借券開始回補",
+          "summary": "鴻海（2317）近期外資借券賣出部位出現回補，近五個交易日外資現股買超31,020張。鴻海基本面良好，預估2027年配息約10元。",
           "stock_name": "鴻海",
           "stock_code": "2317",
-          "time": "2026-12-01 21:30",
+          "time": "2026-12-02 22:13",
           "stocks": [
             "2317"
           ],
-          "comment_count": 2,
-          "like_count": 31,
-          "collected_count": 1,
-          "url": "https://www.cmoney.tw/forum/article/190349194"
+          "comment_count": 19,
+          "like_count": 183,
+          "collected_count": 4,
+          "url": "https://www.cmoney.tw/forum/article/190381602"
         },
         {
-          "id": "190347477",
-          "title": "康舒是國際大廠Bloom Energy的重要零組件供應商 而另一間公司，同為金仁...",
-          "summary": "康舒為國際大廠Bloom Energy的重要零組件供應商，同屬金仁寶集團的金寶則負責電力設備代工。兩家公司皆由許勝雄董事長掌管，近期受惠於Bloom Energy相關業務發展，外資近一週持續進貨。",
-          "stock_name": "金寶",
-          "stock_code": "2312",
-          "time": "2026-12-01 19:29",
+          "id": "190381270",
+          "title": "今天多頭前功盡棄 開盤碰到4300 越過季線反壓4280和頸線4235 隨即遭遇...",
+          "summary": "聯發科（2454）股價開高走低，收黑K並遭遇短多賣壓，需向下測試20日線支撐以進行量縮整理。若能守住第一道防線3,800元或國安基金防線3,700元，並將成交量縮減至8,000張以下，有利於後續挑戰頸線壓力。",
+          "stock_name": "聯發科",
+          "stock_code": "2454",
+          "time": "2026-12-02 21:47",
           "stocks": [
-            "2312"
+            "2454"
+          ],
+          "comment_count": 23,
+          "like_count": 208,
+          "collected_count": 9,
+          "url": "https://www.cmoney.tw/forum/article/190381270"
+        },
+        {
+          "id": "190378807",
+          "title": "00878換股調整動向觀察",
+          "summary": "群聯（8299）：00878 ETF進行換股調整，已將群聯納入成分股，並完成持股比重調整。在半導體族群調整中，投信呈現小幅買入，外資與自營商則進行賣出，股價收盤為1770元。",
+          "stock_name": "群聯",
+          "stock_code": "8299",
+          "time": "2026-12-02 18:49",
+          "stocks": [
+            "2357",
+            "2382",
+            "2356",
+            "3231",
+            "2376"
           ],
           "comment_count": 4,
-          "like_count": 12,
-          "collected_count": 0,
-          "url": "https://www.cmoney.tw/forum/article/190347477"
-        },
-        {
-          "id": "190347161",
-          "title": "鴻海成輝達DSXPOD首家製造商劉揚偉：已做好規模化量產準備",
-          "summary": "鴻海（2317）成為首家採用NVIDIA DSX POD參考設計的業者，將在德州休士頓生產模組化AI工廠貨櫃，預計2027年初推出。",
-          "stock_name": "鴻海",
-          "stock_code": "2317",
-          "time": "2026-12-01 19:06",
-          "stocks": [
-            "2317"
-          ],
-          "comment_count": 6,
-          "like_count": 66,
-          "collected_count": 0,
-          "url": "https://www.cmoney.tw/forum/article/190347161"
-        },
-        {
-          "id": "190345797",
-          "title": "鴻海外資連四買",
-          "summary": "鴻海（2317）近期外資連四買，買回逾三萬張，股價回升至226.5元。公司預計12月5日公布11月營收，市場預期表現亮眼，並預估2026年全年EPS有望突破20元。",
-          "stock_name": "鴻海",
-          "stock_code": "2317",
-          "time": "2026-12-01 17:49",
-          "stocks": [
-            "2317"
-          ],
-          "comment_count": 26,
-          "like_count": 227,
+          "like_count": 31,
           "collected_count": 2,
-          "url": "https://www.cmoney.tw/forum/article/190345797"
+          "url": "https://www.cmoney.tw/forum/article/190378807"
+        },
+        {
+          "id": "190377605",
+          "title": "輝達DSX POD大單到手！",
+          "summary": "鴻海（2317）：受惠輝達DSX POD大單，法人預估鴻海明年EPS將增至24.79元，目標價上看300元。",
+          "stock_name": "鴻海",
+          "stock_code": "2317",
+          "time": "2026-12-02 17:28",
+          "stocks": [
+            "2317"
+          ],
+          "comment_count": 5,
+          "like_count": 17,
+          "collected_count": 0,
+          "url": "https://www.cmoney.tw/forum/article/190377605"
+        },
+        {
+          "id": "190376764",
+          "title": "鴻海這家公司符合巴菲特的價值投資",
+          "summary": "鴻海（2317）：今日三大法人合計小買273張，其中外資買超816張。鴻海作為權值股，今日成為主力當沖控盤焦點，收盤下跌2.5元。",
+          "stock_name": "鴻海",
+          "stock_code": "2317",
+          "time": "2026-12-02 16:57",
+          "stocks": [
+            "2317"
+          ],
+          "comment_count": 18,
+          "like_count": 210,
+          "collected_count": 1,
+          "url": "https://www.cmoney.tw/forum/article/190376764"
+        },
+        {
+          "id": "190374786",
+          "title": "今天解析一檔留言最多的股票",
+          "summary": "正達（3149）：該股近期反彈迅速，主要因籌碼集中於60元附近。分析指出，該區間為先前高位回落時主力大量吸籌所致，排除散戶行為。後續回落過程中的成交量變化顯示主力借勢洗盤，使籌碼更趨集中，內部結構顯示後續具備反彈動能。",
+          "stock_name": "正達",
+          "stock_code": "3149",
+          "time": "2026-12-02 14:54",
+          "stocks": [
+            "TWA00",
+            "3149",
+            "2327",
+            "2409",
+            "2317"
+          ],
+          "comment_count": 0,
+          "like_count": 7,
+          "collected_count": 0,
+          "url": "https://www.cmoney.tw/forum/article/190374786"
+        },
+        {
+          "id": "190373242",
+          "title": "投資鴻海的那些事2026（四十九）",
+          "summary": "鴻海（2317）：依據第三季法說會推估，鴻海明年可能發放9.8元股利。若以4%股利率計算，當股價低於245元時，具備長期投資價值。",
+          "stock_name": "鴻海",
+          "stock_code": "2317",
+          "time": "2026-12-02 13:39",
+          "stocks": [
+            "2317"
+          ],
+          "comment_count": 21,
+          "like_count": 174,
+          "collected_count": 0,
+          "url": "https://www.cmoney.tw/forum/article/190373242"
         }
       ],
-      "kept_count_before_global_dedupe": 9,
-      "dedup_removed_count": 3
+      "kept_count_before_global_dedupe": 14,
+      "dedup_removed_count": 6
     },
     {
       "concept_id": "C50920",
@@ -465,12 +682,12 @@
       "category": "半導體設計",
       "note": "IC 設計基礎模組，受惠 ASIC 與 SoC 開發需求",
       "source_url": "https://www.cmoney.tw/forum/concept/C50920",
-      "raw_count": 9,
-      "recent_count": 9,
+      "raw_count": 10,
+      "recent_count": 8,
       "kept_count": 0,
       "news": [],
-      "kept_count_before_global_dedupe": 3,
-      "dedup_removed_count": 3
+      "kept_count_before_global_dedupe": 2,
+      "dedup_removed_count": 2
     },
     {
       "concept_id": "C50916",
@@ -478,12 +695,49 @@
       "category": "先進封裝",
       "note": "面板級扇出封裝，潛在降低先進封裝成本",
       "source_url": "https://www.cmoney.tw/forum/concept/C50916",
-      "raw_count": 47,
-      "recent_count": 46,
-      "kept_count": 0,
-      "news": [],
-      "kept_count_before_global_dedupe": 7,
-      "dedup_removed_count": 7
+      "raw_count": 61,
+      "recent_count": 55,
+      "kept_count": 2,
+      "news": [
+        {
+          "id": "190382561",
+          "title": "美國「小非農」低於預期",
+          "summary": "美國11月ADP就業人數增加7.6萬人，低於市場預期的8.0萬人。花旗集團表示，基於近期強於預期的經濟數據及股市趨於穩定，預計聯準會將於12月及明年1月連續升息25個基點，修正先前預測聯準會2027年不會升息的觀點。",
+          "stock_name": "台積電",
+          "stock_code": "2330",
+          "time": "2026-12-02 23:32",
+          "stocks": [
+            "TWA00",
+            "0050",
+            "2330"
+          ],
+          "comment_count": 0,
+          "like_count": 7,
+          "collected_count": 0,
+          "url": "https://www.cmoney.tw/forum/article/190382561"
+        },
+        {
+          "id": "190382553",
+          "title": "【12/02 熱門股分析-群創(3481)】",
+          "summary": "群創(3481)近期雖有自營商買盤與MACD偏多訊號，但股價35.6元高於瑞銀目標價23元，且2027年預估EPS僅0.5元，估值恐過熱。盤面出現主力出貨跡象，投資人需留意追高風險。",
+          "stock_name": "群創",
+          "stock_code": "3481",
+          "time": "2026-12-02 23:30",
+          "stocks": [
+            "1802",
+            "2355",
+            "3481",
+            "2409",
+            "2303"
+          ],
+          "comment_count": 0,
+          "like_count": 3,
+          "collected_count": 0,
+          "url": "https://www.cmoney.tw/forum/article/190382553"
+        }
+      ],
+      "kept_count_before_global_dedupe": 17,
+      "dedup_removed_count": 15
     },
     {
       "concept_id": "C50931",
@@ -491,142 +745,43 @@
       "category": "先進封裝",
       "note": "下一代高階封裝材料，與 AI 晶片載板升級有關",
       "source_url": "https://www.cmoney.tw/forum/concept/C50931",
-      "raw_count": 26,
-      "recent_count": 26,
-      "kept_count": 7,
+      "raw_count": 23,
+      "recent_count": 23,
+      "kept_count": 2,
       "news": [
         {
-          "id": "190350738",
-          "title": "12月作帳季來了：建議不要跟外資，只盯投信這5條籌碼鐵律？",
-          "summary": "台股進入12月作帳季，投信籌碼觀察有五大鐵律：重視買超連續性而非單日數據；持股比例若超過25%應警覺風險；季底前佈局而非追高；進場時即設定停損，不依賴投信賣出訊號才動作；避開外資與投信對作的籌碼結構。",
-          "stock_name": "台股",
-          "stock_code": "TWA00",
-          "time": "2026-12-01 23:23",
+          "id": "190384152",
+          "title": "《景碩》盤中發出起漲訊號、盤後又入選「低檔槌子」",
+          "summary": "景碩(3189)於12月2日盤中發出起漲訊號，但收盤下跌4.45%至580元，成交量32,962張，大戶買賣超為-4,039張。技術面上站上5日均線但跌破20日均線，三大法人同步賣超。",
+          "stock_name": "景碩",
+          "stock_code": "3189",
+          "time": "2026-12-03 03:25",
           "stocks": [
-            "TWA00",
-            "2468",
-            "2408",
-            "3189",
-            "2002"
-          ],
-          "comment_count": 3,
-          "like_count": 31,
-          "collected_count": 9,
-          "url": "https://www.cmoney.tw/forum/article/190350738"
-        },
-        {
-          "id": "190350581",
-          "title": "炒股二十年，從虧到想刪軟體到靠它養家，二十年看盤只留這三條線 說真的，我不是什麼...",
-          "summary": "投資人分享簡化看盤指標的經驗，強調指標非預測工具，應作為確認市場力道的參考。KD指標看鈍化而非猜高低點；RSI以50為多空分界，站上50偏多操作；MACD觀察柱狀體變化以判斷動能增減。",
-          "stock_name": "台股",
-          "stock_code": "TWA00",
-          "time": "2026-12-01 23:07",
-          "stocks": [
-            "TWA00",
-            "3189",
-            "3037",
-            "6182",
-            "1303"
-          ],
-          "comment_count": 10,
-          "like_count": 133,
-          "collected_count": 82,
-          "url": "https://www.cmoney.tw/forum/article/190350581"
-        },
-        {
-          "id": "190349670",
-          "title": "12/1阿姨聊減法選股：400萬滾到2100萬5步驟",
-          "summary": "投資人分享減法選股策略，強調先觀察大盤與均線位階判斷多空環境。選股時重視量價配合，突破整理區間需有量能支撐；籌碼面觀察法人連續買超與支撐位表現。",
-          "stock_name": "台股",
-          "stock_code": "TWA00",
-          "time": "2026-12-01 22:10",
-          "stocks": [
-            "TWA00",
-            "2313",
-            "1802",
-            "4916",
-            "2449"
-          ],
-          "comment_count": 4,
-          "like_count": 52,
-          "collected_count": 23,
-          "url": "https://www.cmoney.tw/forum/article/190349670"
-        },
-        {
-          "id": "190349339",
-          "title": "投信連買千億！破兆巨量後明天看誰？",
-          "summary": "針對大盤成交量破兆後的盤勢，投信連續買超顯示內資作帳企圖。欣興(3037)跳空鎖漲停越過月線與年線，建議持股者守住月線，空手者待拉回測試支撐。華通(2313)受低軌衛星題材帶動，短線乖離大，建議守5日線。",
-          "stock_name": "欣興",
-          "stock_code": "3037",
-          "time": "2026-12-01 21:41",
-          "stocks": [
-            "TWA00",
-            "2408",
-            "2344",
-            "3037",
             "3189"
           ],
-          "comment_count": 4,
-          "like_count": 49,
-          "collected_count": 2,
-          "url": "https://www.cmoney.tw/forum/article/190349339"
+          "comment_count": 0,
+          "like_count": 1,
+          "collected_count": 0,
+          "url": "https://www.cmoney.tw/forum/article/190384152"
         },
         {
-          "id": "190349133",
-          "title": "做短線這麼多年：我下單前只盯「成交量」這 5 條準則",
-          "summary": "短線交易應以成交量為核心指標。原則包括：價漲量縮不追高；突破需有成交量放大至昨日1.5倍以上；強勢股回檔時量縮為佳；高檔爆天量長黑應執行停利或停損；避開日成交量低於3000張的冷門股。",
-          "stock_name": "台股",
-          "stock_code": "TWA00",
-          "time": "2026-12-01 21:26",
-          "stocks": [
-            "TWA00",
-            "2615",
-            "2344",
-            "2409",
-            "3481"
-          ],
-          "comment_count": 6,
-          "like_count": 79,
-          "collected_count": 16,
-          "url": "https://www.cmoney.tw/forum/article/190349133"
-        },
-        {
-          "id": "190347062",
-          "title": "《群創》盤中發出起漲訊號、盤後又入選「低檔長紅」",
-          "summary": "群創(3481)於12月1日盤中發出起漲訊號，突破3日高、5日高及昨日高點，收盤上漲1.55%，成交量為5日均量1.5倍，並站上5日與20日均線。",
+          "id": "190384132",
+          "title": "《群創》12/2 誰在大買？【港商野村】買超 4,528 張居冠",
+          "summary": "群創(3481)於12月2日收盤價為35.60元，下跌1.11%。盤後分點買賣超數據顯示，港商野村買超4,528張居冠，台灣摩根士丹利則賣超3,561張，美林買超2,808張，新加坡商瑞銀賣超1,252張。",
           "stock_name": "群創",
           "stock_code": "3481",
-          "time": "2026-12-01 19:02",
+          "time": "2026-12-03 03:15",
           "stocks": [
             "3481"
           ],
           "comment_count": 0,
-          "like_count": 14,
-          "collected_count": 1,
-          "url": "https://www.cmoney.tw/forum/article/190347062"
-        },
-        {
-          "id": "190342060",
-          "title": "🥰台積電盤中觸碰BBAND 二週波段目標價，很快就能恢復身",
-          "summary": "台積電（2330）今年預估EPS為100元，明年預估EPS為150元。欣興、南電、景碩等個股隨台積電上漲攻勢開高走高。鴻海目前處於橫盤整理走勢，跌破日線與週線多頭位置。",
-          "stock_name": "台積電",
-          "stock_code": "2330",
-          "time": "2026-12-01 14:17",
-          "stocks": [
-            "2330",
-            "2303",
-            "2603",
-            "2317",
-            "3037"
-          ],
-          "comment_count": 9,
-          "like_count": 61,
+          "like_count": 1,
           "collected_count": 0,
-          "url": "https://www.cmoney.tw/forum/article/190342060"
+          "url": "https://www.cmoney.tw/forum/article/190384132"
         }
       ],
       "kept_count_before_global_dedupe": 7,
-      "dedup_removed_count": 0
+      "dedup_removed_count": 5
     },
     {
       "concept_id": "C50913",
@@ -634,27 +789,11 @@
       "category": "半導體",
       "note": "DRAM、NAND 與 AI 伺服器需求相關",
       "source_url": "https://www.cmoney.tw/forum/concept/C50913",
-      "raw_count": 24,
-      "recent_count": 24,
-      "kept_count": 1,
-      "news": [
-        {
-          "id": "190337222",
-          "title": "主力今天好兇",
-          "summary": "南亞科（2408）：盤中觀察到主力資金動作，該股在漲停板價位多次出現大單敲進，其中曾有兩千多張鎖單遭賣出後，隨即補進三千多張鎖單，隨後更有七千張大單進場鎖住漲停價位。",
-          "stock_name": "南亞科",
-          "stock_code": "2408",
-          "time": "2026-12-01 11:55",
-          "stocks": [
-            "2408"
-          ],
-          "comment_count": 3,
-          "like_count": 7,
-          "collected_count": 0,
-          "url": "https://www.cmoney.tw/forum/article/190337222"
-        }
-      ],
-      "kept_count_before_global_dedupe": 5,
+      "raw_count": 13,
+      "recent_count": 13,
+      "kept_count": 0,
+      "news": [],
+      "kept_count_before_global_dedupe": 4,
       "dedup_removed_count": 4
     },
     {
@@ -676,81 +815,50 @@
       "category": "AI 伺服器",
       "note": "資料中心高速傳輸需求提升",
       "source_url": "https://www.cmoney.tw/forum/concept/C50911",
-      "raw_count": 53,
-      "recent_count": 52,
-      "kept_count": 4,
+      "raw_count": 59,
+      "recent_count": 55,
+      "kept_count": 2,
       "news": [
         {
-          "id": "190350960",
-          "title": "《聯電》AI 盤中發出起漲訊號，三大法人卻賣超 1,313 張",
-          "summary": "聯電（2303）12月1日盤中發出起漲訊號，終場上漲3.49%收在94.8元，成交量為5日均量1.3倍，並站上5日與20日均線。",
-          "stock_name": "聯電",
-          "stock_code": "2303",
-          "time": "2026-12-01 23:47",
+          "id": "190383205",
+          "title": "元大投顧發布2027年光通訊產業展望報告，指出AI需求推升光收發模組規格與數量，...",
+          "summary": "元大投顧發布2027年光通訊產業展望報告，指出AI需求推升光收發模組規格與數量，且NPO/CPO進入量產，帶動光晶片、DSP、PCB與鏡頭供應鏈。報告點名看好聯亞、全新、環宇-KY、達發、臻鼎-KY及晶技等標的。",
+          "stock_name": "聯亞",
+          "stock_code": "3081",
+          "time": "2026-12-03 00:33",
           "stocks": [
-            "2303"
+            "3081",
+            "2455",
+            "4991",
+            "4958",
+            "3042"
           ],
           "comment_count": 0,
-          "like_count": 6,
+          "like_count": 8,
           "collected_count": 0,
-          "url": "https://www.cmoney.tw/forum/article/190350960"
+          "url": "https://www.cmoney.tw/forum/article/190383205"
         },
         {
-          "id": "190348426",
-          "title": "投信1日買超前十大 鎖定電金 日月光投控、兆豐金居前",
-          "summary": "台股12月1日加權指數收41540.04點，三大法人買超257.31億元。投信買超前十大個股中，電子股佔6檔、金融股3檔及傳產股1檔。",
-          "stock_name": "第一金、永豐金、兆豐金",
-          "stock_code": "2892, 2890, 2886",
-          "time": "2026-12-01 20:31",
+          "id": "190382134",
+          "title": "正文4906, 黑馬股！",
+          "summary": "正文（4906）於法說會中表示，公司已完成轉型，在網通、OOBM及光通訊領域具備契機與突破。目前公司處於發債緘默期，對未來預測不便多言，但研發技術持續由楊老師主導。",
+          "stock_name": "正文",
+          "stock_code": "4906",
+          "time": "2026-12-02 22:59",
           "stocks": [
-            "TWA00",
-            "2892",
-            "2890",
-            "2886",
-            "2303"
+            "4906",
+            "3163",
+            "2345",
+            "TWA00"
           ],
-          "comment_count": 0,
-          "like_count": 12,
-          "collected_count": 0,
-          "url": "https://www.cmoney.tw/forum/article/190348426"
-        },
-        {
-          "id": "190347838",
-          "title": "四萬二沒站穩！衛星股續強，明天誰能接棒？",
-          "summary": "台股12月1日收41540點，盤中一度衝高後回落。法人買超延續，其中低軌衛星相關個股如華通、穩懋與昇達科獲投信連續買超。市場關注SpaceX太空資料中心計畫對供應鏈的帶動，但短期營收貢獻仍需視實際出貨與客戶認證而定。",
-          "stock_name": "華通、穩懋、昇達科",
-          "stock_code": "2313, 3105, 3491",
-          "time": "2026-12-01 19:48",
-          "stocks": [
-            "2480",
-            "6782",
-            "3029",
-            "2313",
-            "3105"
-          ],
-          "comment_count": 0,
-          "like_count": 17,
+          "comment_count": 1,
+          "like_count": 13,
           "collected_count": 1,
-          "url": "https://www.cmoney.tw/forum/article/190347838"
-        },
-        {
-          "id": "190343141",
-          "title": "內行人看門道",
-          "summary": "聯電12月1日股價表現強於大盤，終場上漲約3.5%，收復月線約94.2元。若股價能站穩月線3天，後市偏多看待。以回升價位分析，若能站穩93.5元，將有機會挑戰107.5元高點。",
-          "stock_name": "聯電",
-          "stock_code": "2303",
-          "time": "2026-12-01 15:33",
-          "stocks": [
-            "2303"
-          ],
-          "comment_count": 2,
-          "like_count": 46,
-          "collected_count": 0,
-          "url": "https://www.cmoney.tw/forum/article/190343141"
+          "url": "https://www.cmoney.tw/forum/article/190382134"
         }
       ],
-      "kept_count_before_global_dedupe": 8,
-      "dedup_removed_count": 4
+      "kept_count_before_global_dedupe": 17,
+      "dedup_removed_count": 15
     },
     {
       "concept_id": "C50918",
@@ -836,12 +944,32 @@
       "category": "半導體",
       "note": "電動車、電源管理與高壓應用相關",
       "source_url": "https://www.cmoney.tw/forum/concept/C50873",
-      "raw_count": 5,
-      "recent_count": 4,
-      "kept_count": 0,
-      "news": [],
-      "kept_count_before_global_dedupe": 0,
-      "dedup_removed_count": 0
+      "raw_count": 6,
+      "recent_count": 6,
+      "kept_count": 1,
+      "news": [
+        {
+          "id": "190379572",
+          "title": "中美晶集團 企業版圖愈來愈大／長期投資人的心臟也愈來愈強！",
+          "summary": "中美晶集團近期股價走弱，環球晶9月發行GDR認購需求雖高，但股價隨後大幅回檔。美光與環球晶合作案由預付款轉為私募可轉換公司債，引發股權稀釋疑慮。",
+          "stock_name": "中美晶",
+          "stock_code": "5483",
+          "time": "2026-12-02 19:47",
+          "stocks": [
+            "5483",
+            "6488",
+            "4772",
+            "8086",
+            "8255"
+          ],
+          "comment_count": 7,
+          "like_count": 49,
+          "collected_count": 1,
+          "url": "https://www.cmoney.tw/forum/article/190379572"
+        }
+      ],
+      "kept_count_before_global_dedupe": 2,
+      "dedup_removed_count": 1
     },
     {
       "concept_id": "C50530",
@@ -849,32 +977,58 @@
       "category": "半導體材料",
       "note": "半導體上游基礎材料",
       "source_url": "https://www.cmoney.tw/forum/concept/C50530",
-      "raw_count": 57,
-      "recent_count": 55,
-      "kept_count": 1,
+      "raw_count": 63,
+      "recent_count": 58,
+      "kept_count": 3,
       "news": [
         {
-          "id": "190326747",
-          "title": "反彈，操作筆記",
-          "summary": "大銀微系統（4576）：投資人於大盤反彈期間進行操作筆記，提到因看好大銀微系統相對強勢，將其新增至持股名單中。該投資人採取逢高降低融資部位的策略，目標在年底前取回部分獲利，並強調此為個人交易紀錄，非投資建議。",
-          "stock_name": "大銀微系統",
-          "stock_code": "4576",
-          "time": "2026-12-01 08:19",
+          "id": "190384164",
+          "title": "《穩懋》12/2 誰在大買？【台灣摩根士丹利】買超 3,160 張居冠",
+          "summary": "穩懋（3105）12月2日收盤價為564元，漲幅5.03%。根據分點買賣超數據，台灣摩根士丹利買超3,160張居冠，均價576.7元；凱基-站前買超2,423張，均價579.2元。",
+          "stock_name": "穩懋",
+          "stock_code": "3105",
+          "time": "2026-12-03 03:30",
           "stocks": [
-            "6239",
-            "2330",
-            "6922",
-            "2615",
-            "4576"
+            "3105"
           ],
-          "comment_count": 8,
-          "like_count": 70,
-          "collected_count": 2,
-          "url": "https://www.cmoney.tw/forum/article/190326747"
+          "comment_count": 0,
+          "like_count": 1,
+          "collected_count": 0,
+          "url": "https://www.cmoney.tw/forum/article/190384164"
+        },
+        {
+          "id": "190383771",
+          "title": "Teter 變焦點",
+          "summary": "輝達法務長Teter成為出口管制調查焦點。若Teter配合黃仁勳說法，黃仁勳面臨政治壓力但暫無刑事風險；若Teter說法含糊，國會將要求調閱郵件與會議紀錄；",
+          "stock_name": "輝達",
+          "stock_code": "NVDA",
+          "time": "2026-12-03 02:19",
+          "stocks": [
+            "2330"
+          ],
+          "comment_count": 0,
+          "like_count": 2,
+          "collected_count": 0,
+          "url": "https://www.cmoney.tw/forum/article/190383771"
+        },
+        {
+          "id": "190382983",
+          "title": "上班沒看盤？1 分鐘看懂《聯電》12/02 發生什麼事",
+          "summary": "聯電（2303）12月2日收盤價92.9元，下跌2.00%，成交量129,632張。三大法人動向為外資賣超32,952張，投信買超16,068張，自營商賣超3,511張。",
+          "stock_name": "聯電",
+          "stock_code": "2303",
+          "time": "2026-12-03 00:10",
+          "stocks": [
+            "2303"
+          ],
+          "comment_count": 0,
+          "like_count": 4,
+          "collected_count": 0,
+          "url": "https://www.cmoney.tw/forum/article/190382983"
         }
       ],
-      "kept_count_before_global_dedupe": 10,
-      "dedup_removed_count": 9
+      "kept_count_before_global_dedupe": 21,
+      "dedup_removed_count": 18
     },
     {
       "concept_id": "C50862",
@@ -908,31 +1062,69 @@
       "category": "電子零組件",
       "note": "AI 伺服器、車用與高速傳輸需求相關",
       "source_url": "https://www.cmoney.tw/forum/concept/C50863",
-      "raw_count": 4,
-      "recent_count": 4,
-      "kept_count": 1,
+      "raw_count": 3,
+      "recent_count": 3,
+      "kept_count": 2,
       "news": [
         {
-          "id": "190342096",
-          "title": "暖暖冬陽，滿江紅的喜悅😁",
-          "summary": "創意(3443)於11/23爆量換手，KD指標低檔黃金交叉。世芯-KY(3661)成交量高於多個波段高點，若帶量突破盤整區高點，將形成長達五個月的盤整大底。",
-          "stock_name": "創意、世芯-KY、聯發科",
-          "stock_code": "3443、3661、2454",
-          "time": "2026-12-01 14:21",
+          "id": "190380141",
+          "title": "[00403A 操作日報] 經理人重手加碼封測與測試介面",
+          "summary": "統一升級50主動式ETF經理人近期操作顯示，資金明顯轉向半導體後端與伺服器周邊。經理人加碼華通800張、日月光投控700張，並同步買進穎崴與旺矽以佈局封測及測試介面族群。",
+          "stock_name": "華通、日月光投控、穎崴",
+          "stock_code": "2313, 3711, 6515",
+          "time": "2026-12-02 20:26",
           "stocks": [
-            "3661",
-            "3443",
-            "2454",
-            "3529",
-            "3533"
+            "00403A",
+            "2313",
+            "3711",
+            "6515",
+            "6223",
+            "3653",
+            "2383",
+            "8358",
+            "3450",
+            "2308",
+            "3665"
           ],
-          "comment_count": 9,
-          "like_count": 45,
+          "comment_count": 1,
+          "like_count": 13,
           "collected_count": 1,
-          "url": "https://www.cmoney.tw/forum/article/190342096"
+          "url": "https://www.cmoney.tw/forum/article/190380141"
+        },
+        {
+          "id": "190379449",
+          "title": "12/02 主動式ETF共識｜高力漲近10%遭砍，多檔跌了反掃",
+          "summary": "主動式ETF經理人近期操作呈現換股趨勢，高力雖大漲近10%卻遭3家經理人調節，南電、南亞科、緯穎與台達電亦遭減碼。買進共識則集中於跌深個股與航運，其中旺矽獲6家經理人加碼，健策與創意分別獲5家買盤追捧。",
+          "stock_name": "旺矽、健策、創意",
+          "stock_code": "6223, 3653, 3443",
+          "time": "2026-12-02 19:34",
+          "stocks": [
+            "00981A",
+            "8996",
+            "8046",
+            "1303",
+            "2408",
+            "6669",
+            "2308",
+            "6223",
+            "2609",
+            "3653",
+            "3443",
+            "2603",
+            "2383",
+            "6515",
+            "3264",
+            "6271",
+            "1476",
+            "2355"
+          ],
+          "comment_count": 0,
+          "like_count": 9,
+          "collected_count": 1,
+          "url": "https://www.cmoney.tw/forum/article/190379449"
         }
       ],
-      "kept_count_before_global_dedupe": 1,
+      "kept_count_before_global_dedupe": 2,
       "dedup_removed_count": 0
     },
     {
@@ -954,66 +1146,28 @@
       "category": "車用電子",
       "note": "EV、車用半導體、電池與電力系統相關",
       "source_url": "https://www.cmoney.tw/forum/concept/C50500",
-      "raw_count": 31,
-      "recent_count": 30,
-      "kept_count": 3,
+      "raw_count": 36,
+      "recent_count": 34,
+      "kept_count": 1,
       "news": [
         {
-          "id": "190353029",
-          "title": "輝達布局 AI 工廠 力推貨櫃式運算系統 DSX POD 獨家釋單鴻海 2026...",
-          "summary": "鴻海（2317）獲輝達獨家訂單，將於美國德州生產輝達推出的模組化AI運算系統「DSX POD」。該產品採貨櫃式設計，旨在降低大型資料中心建置阻力並提升部署效率，預計明年初推出。",
+          "id": "190377846",
+          "title": "鴻海外資持續買進，借卷開始降低",
+          "summary": "鴻海（2317）受惠於輝達GTC大會點名其DSX POD AI工廠貨櫃為獨家供應，且與SpaceX合作太空VR資料中心。目前本益比低於10倍，法人預估2027年EPS成長，市場目標價上看300至400元。",
           "stock_name": "鴻海",
           "stock_code": "2317",
-          "time": "2026-12-02 04:39",
+          "time": "2026-12-02 17:43",
           "stocks": [
-            "TWA00",
             "2317"
           ],
-          "comment_count": 1,
-          "like_count": 6,
+          "comment_count": 25,
+          "like_count": 215,
           "collected_count": 0,
-          "url": "https://www.cmoney.tw/forum/article/190353029"
-        },
-        {
-          "id": "190353019",
-          "title": "AI 明年上太空！輝達、SpaceX 重磅合作 台鏈跟著起飛 2026/12/0...",
-          "summary": "輝達宣布攜手SpaceX開發專為外太空設計的AI運算平台「Kyber Galaxy」，預計明年隨火箭升空。該平台搭載72顆Rubin GPU與32顆Vera CPU，具備抗輻射與自動修復功能，體積僅為地球同級機櫃的三分之。",
-          "stock_name": "鴻海",
-          "stock_code": "2317",
-          "time": "2026-12-02 04:36",
-          "stocks": [
-            "TWA00",
-            "2317",
-            "2382",
-            "3491",
-            "2313"
-          ],
-          "comment_count": 0,
-          "like_count": 6,
-          "collected_count": 0,
-          "url": "https://www.cmoney.tw/forum/article/190353019"
-        },
-        {
-          "id": "190353004",
-          "title": "輝達擴展地表與太空運算，鴻海奪貨櫃大單",
-          "summary": "輝達擴張AI基礎設施，由鴻海（2317）獨家拿下模組化AI運算系統DSX POD貨櫃大單，預計於美國德州生產。鴻海透過精密加工與垂直整合，使該產品電力降低30%、每瓦詞元提升50%，且鴻海AI機櫃產量已倍增至每周2,00。",
-          "stock_name": "鴻海",
-          "stock_code": "2317",
-          "time": "2026-12-02 04:32",
-          "stocks": [
-            "TWA00",
-            "2317",
-            "2382",
-            "3231"
-          ],
-          "comment_count": 1,
-          "like_count": 2,
-          "collected_count": 0,
-          "url": "https://www.cmoney.tw/forum/article/190353004"
+          "url": "https://www.cmoney.tw/forum/article/190377846"
         }
       ],
-      "kept_count_before_global_dedupe": 5,
-      "dedup_removed_count": 2
+      "kept_count_before_global_dedupe": 8,
+      "dedup_removed_count": 7
     }
   ]
 }
